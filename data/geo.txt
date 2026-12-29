@@ -1,0 +1,69 @@
+# address exactly as in doc.txt | lat | lng | how (a = address point, State of Texas; n = next-door address point; s = street-range estimate, US Census) | optional address to hand to the maps app when the guide's wording would mislead it
+7134 Oakwood Glen Blvd, Spring, TX 77379|30.02483|-95.52403|a
+9561 Jones Rd, Houston, TX 77065|29.91149|-95.58584|a
+9579 Jones Rd, Houston, TX 77065|29.91207|-95.58584|a
+12020 FM 1960 W Ste 800, Houston, TX 77065|29.92472|-95.59967|a
+440 Rayford Rd, The Woodlands, TX 77386|30.12627|-95.43663|a
+9337 Spring Cypress Rd, Spring, TX, 77379|30.02577|-95.56423|a
+26321 Northwest Fwy, Cypress, TX, 77057|29.97362|-95.70208|a|26321 Northwest Fwy, Cypress, TX 77429
+8854 Spring Cypress Rd, Spring, TX 77379|30.03181|-95.55695|a
+9662 TX-242 Ste 300, Conroe, TX 77385|30.20839|-95.43047|s
+4750 Cypress Creek Pkwy, Houston, TX 77069|29.98573|-95.50313|a
+6224 Spring Cypress Rd #109, Spring, TX 77379|30.04853|-95.51382|s
+21939 Gosling Rd, Spring, TX 77389|30.08303|-95.50712|a
+10728 Cypress Creek Pkwy, Houston, TX 77070|29.93592|-95.58209|a
+5200 Farm to Market 2920 #120, Spring, TX 77388|30.07454|-95.4984|a|5200 FM 2920 #120, Spring, TX 77388
+10640 Cypress Creek Pkwy, Houston, TX 77070|29.93634|-95.5806|a
+12228 Antoine Dr b, Houston, TX 77066|29.95957|-95.47914|a
+9610 Louetta Rd, Spring, TX 77379|30.00345|-95.55596|s
+10130 Grant Rd ste 204, Houston, TX 77070|29.96794|-95.57027|a
+3422 Farm to Market, 2920 #120, Spring, TX 77388|30.07103|-95.47169|a|3422 FM 2920 #120, Spring, TX 77388
+5901 Hillcroft St, Houston, TX 77036|29.71879|-95.50042|a
+6800 Southwest Fwy, Houston, TX 77074|29.71364|-95.50431|a
+14443 Bellaire Blvd, Houston, TX 77083|29.70382|-95.63947|a
+5711 Hillcroft Ave #A-3, Houston, TX 77036|29.72035|-95.50026|a
+3758 S Gessner Rd, Houston, TX 77063|29.72341|-95.54021|a
+7705 Westheimer Rd, Houston, TX 77063|29.73713|-95.50397|a
+17001 W Little York Rd, Houston, TX 77084|29.86502|-95.66325|s
+9715 Bellaire Blvd Ste b, Houston, TX 77036|29.70426|-95.55239|a
+5887 Westheimer Rd, Houston, TX 77057|29.73728|-95.48383|a
+5909 Washington Ave, Houston, TX, 77007|29.77072|-95.42148|a
+6433 Westheimer Rd, Houston, TX 77057|29.7372|-95.49768|a
+5901 Hillcroft St b6, Houston, TX 77036|29.7182|-95.49973|a
+5740 San Felipe St #100, Houston, TX 77057|29.75053|-95.47867|a
+9330 Bellaire Blvd, Houston, TX 77036|29.70598|-95.54797|a
+2825 S Kirkwood Rd, Suite 800, Houston, TX 77082|29.73234|-95.58884|a
+9350 Westheimer Rd, Houston, TX 77063|29.73789|-95.52842|a
+10021 S Texas 6, Sugar Land, TX 77498|29.66856|-95.6429|a
+15210 state Hwy 3 ste 101, Webster, TX 77598|29.56646|-95.14505|s
+636 State Highway 6 S, Ste 100, Sugar Land, TX 77478|29.60806|-95.64295|a
+10525 W Grand Pkwy S, Ste 100, Richmond, TX 77407|29.65318|-95.70837|a
+12521 FM 1464 Rd, Sugar Land, Texas 77498|29.63825|-95.68151|s
+7120 FM 1464, Richmond, TX 77407|29.69959|-95.68881|a
+11920 S Texas 6 Suite 1300, Sugar Land, TX 77498|29.64341|-95.65325|a
+11836 S Texas 6, Sugar Land, TX 77498|29.644|-95.65236|a
+18321 W Airport Blvd Suite 109, Richmond, TX 77407|29.65036|-95.70386|a
+11434 FM 1464 Suite 400, Richmond, TX 77407|29.64804|-95.6788|n
+636 Hwy 6 Suit 300, Sugar Land, TX, 77478|29.60806|-95.64295|a|636 Highway 6 S Suite 300, Sugar Land, TX 77478
+8100 FM 1464, Richmond, TX 77407|29.69211|-95.6878|a
+13425 University Blvd #500, Sugar Land, TX 77479|29.58684|-95.648|a
+15215 Southwest Fwy, Sugar Land, TX 77478|29.60353|-95.61093|a
+10760 Barker Cypress Rd Ste 200, Cypress, TX 77433|29.93712|-95.68036|n
+3370 Hwy 6, Sugar Land, TX 77478|29.59038|-95.6019|n
+2625 Town Center Blvd N, Sugar Land, TX 77479|29.59303|-95.61928|a
+5022 Hwy 90 Alt, Sugar Land, TX 77498|29.60143|-95.68108|a
+13420A W Bellfort, Sugar Land, TX 77498|29.66217|-95.61965|a
+8620 Grand Mission Blvd, Richmond, TX 77407|29.68455|-95.71616|a
+11902 S Texas 6, Sugar Land, TX 77498|29.64358|-95.6523|a
+4707 Hwy 6, Missouri City, TX 77459|29.58175|-95.58086|a|4707 Highway 6, Missouri City, TX 77459
+16525 Lexington Blvd, Sugar Land, TX 77479|29.5882|-95.62338|a
+8818 Harlem Rd Ste 900, Richmond, TX 77407|29.68137|-95.71588|a
+6560 Greatwood Pkwy #100, Sugar Land, TX 77479|29.56081|-95.6864|a
+9409 S Texas 6, Houston, TX 77083|29.67677|-95.64267|a
+4821 LJ Pkwy #40, Sugar Land, TX 77479|29.55351|-95.58603|n
+11200 S Wilcrest Dr, Houston, TX 77099|29.6592|-95.57015|a
+4020 FM 1463 Rd, Ste 104, Katy, TX 77494|29.73349|-95.84599|n
+23445 Kingsland Blvd #200, Katy, TX 77494|29.77208|-95.78203|s
+402 W Grand Pkwy S #108, Katy, TX 77494|29.77714|-95.77963|a
+10223 Broadway St, Pearland, TX 77584|29.55657|-95.37968|a
+601 State Highway 75 N, Huntsville, TX 77320|30.73632|-95.59133|a

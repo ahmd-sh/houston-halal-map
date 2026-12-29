@@ -1,0 +1,620 @@
+{
+ "updated": "December 22nd, 2026",
+ "checked": "2026-12-29",
+ "places": [
+  {
+   "name": "Barbecue Grill Station",
+   "addr": "7134 Oakwood Glen Blvd, Spring, TX 77379",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Big Stack Burger",
+   "addr": "9561 Jones Rd, Houston, TX 77065",
+   "status": "part",
+   "ok": "Everything except chicken and Hot dogs is Halal suitable",
+   "avoid": "Avoid all menu items containing chicken and hot dogs.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Chung Fa",
+   "addr": "9579 Jones Rd, Houston, TX 77065",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Gyro King - Made in NYC (Only this location)",
+   "addr": "12020 FM 1960 W Ste 800, Houston, TX 77065",
+   "status": "part",
+   "ok": "Everything except chicken is Halal suitable",
+   "avoid": "Avoid all menu items containing chicken.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Midnight Cravings",
+   "addr": "440 Rayford Rd, The Woodlands, TX 77386",
+   "status": "part",
+   "ok": "All desserts are Halal Suitable except for cookies containing gummies",
+   "avoid": "Avoid all menu items containing gummies.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Midnight Cravings",
+   "addr": "9337 Spring Cypress Rd, Spring, TX, 77379",
+   "status": "part",
+   "ok": "All desserts are Halal Suitable except for cookies containing gummies",
+   "avoid": "Avoid all menu items containing gummies.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Midnight Cravings",
+   "addr": "26321 Northwest Fwy, Cypress, TX, 77057",
+   "status": "part",
+   "ok": "All desserts are Halal Suitable except for cookies containing gummies",
+   "avoid": "Avoid all menu items containing gummies.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "OMG! Burger (Spring and Sugarland locations only)",
+   "addr": "8854 Spring Cypress Rd, Spring, TX 77379",
+   "status": "part",
+   "ok": "Chicken and beef only",
+   "avoid": "Avoid all menu items containing brisket, hot dogs, and beef bacon.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Pizza Twist",
+   "addr": "9662 TX-242 Ste 300, Conroe, TX 77385",
+   "status": "part",
+   "ok": "Everything except beef is Halal Suitable",
+   "avoid": "Avoid all menu items containing beef.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Ramadhan Halal",
+   "addr": "4750 Cypress Creek Pkwy, Houston, TX 77069",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Sami’s Gyro House",
+   "addr": "6224 Spring Cypress Rd #109, Spring, TX 77379",
+   "status": "part",
+   "ok": "Everything except chicken is Halal suitable",
+   "avoid": "Avoid all menu items containing chicken.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Stack & Slice",
+   "addr": "21939 Gosling Rd, Spring, TX 77389",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Tandoori Kabob House",
+   "addr": "10728 Cypress Creek Pkwy, Houston, TX 77070",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Tara Grill & Cafe",
+   "addr": "5200 Farm to Market 2920 #120, Spring, TX 77388",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Tempura",
+   "addr": "10640 Cypress Creek Pkwy, Houston, TX 77070",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Tempura (Antoine location)",
+   "addr": "12228 Antoine Dr b, Houston, TX 77066",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "The Churro King",
+   "addr": "All Locations",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Tikka Munch",
+   "addr": "9610 Louetta Rd, Spring, TX 77379",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Urban Skillet",
+   "addr": "10130 Grant Rd ste 204, Houston, TX 77070",
+   "status": "part",
+   "ok": "Everything is Halal except sausage, hot dogs, and brisket",
+   "avoid": "Avoid all menu items containing sausage, hot dogs, and brisket. The Katy location does not meet the standards of this Halal guide, and should be avoided.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Wok & Karahi",
+   "addr": "3422 Farm to Market, 2920 #120, Spring, TX 77388",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken.",
+   "area": "North Houston / Spring / Cypress"
+  },
+  {
+   "name": "Angara Kabab and Karahi",
+   "addr": "5901 Hillcroft St, Houston, TX 77036",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Beikos Mediterranean Cuisine",
+   "addr": "6800 Southwest Fwy, Houston, TX 77074",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken.",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Chain Smoker BBQ",
+   "addr": "14443 Bellaire Blvd, Houston, TX 77083",
+   "status": "part",
+   "ok": "Everything except Brisket is Halal suitable.",
+   "avoid": "Avoid all menu items containing brisket.",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Chowpatty Chat",
+   "addr": "5711 Hillcroft Ave #A-3, Houston, TX 77036",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Hadramout Restaurant",
+   "addr": "3758 S Gessner Rd, Houston, TX 77063",
+   "status": "part",
+   "ok": "Everything except chicken",
+   "avoid": "Avoid all menu items containing chicken",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Halal Gyro King",
+   "addr": "7705 Westheimer Rd, Houston, TX 77063",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Khan BBQ & Grill",
+   "addr": "17001 W Little York Rd, Houston, TX 77084",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Ma’s House - Chinese Halal Cuisine",
+   "addr": "9715 Bellaire Blvd Ste b, Houston, TX 77036",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Midnight Cravings",
+   "addr": "5887 Westheimer Rd, Houston, TX 77057",
+   "status": "part",
+   "ok": "All desserts are Halal Suitable except for cookies containing gummies",
+   "avoid": "Avoid all menu items containing gummies.",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Midnight Cravings",
+   "addr": "5909 Washington Ave, Houston, TX, 77007",
+   "status": "part",
+   "ok": "All desserts are Halal Suitable except for cookies containing gummies",
+   "avoid": "Avoid all menu items containing gummies.",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Shawarma House",
+   "addr": "6433 Westheimer Rd, Houston, TX 77057",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid chicken tenders, chicken nuggets, and chicken wings.",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Tempura",
+   "addr": "5901 Hillcroft St b6, Houston, TX 77036",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "The Butcher’s Grille",
+   "addr": "5740 San Felipe St #100, Houston, TX 77057",
+   "status": "part",
+   "ok": "Everything is Halal Suitable except for the beef bacon, Sujok, and all the steaks",
+   "avoid": "Avoid all menu items containing beef bacon, Sujok, and steaks.",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Turan Uyghur Kitchen",
+   "addr": "9330 Bellaire Blvd, Houston, TX 77036",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Wing it",
+   "addr": "2825 S Kirkwood Rd, Suite 800, Houston, TX 77082",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken.",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Zaferan Mediterranean Lounge",
+   "addr": "9350 Westheimer Rd, Houston, TX 77063",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Houston / Hillcroft / Bellaire / Westheimer / Chimney Rock"
+  },
+  {
+   "name": "Abusito’s (Food truck)",
+   "addr": "10021 S Texas 6, Sugar Land, TX 77498",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken, shrimp, and fish",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Alief (Indo Pak restaurant)",
+   "addr": "15210 state Hwy 3 ste 101, Webster, TX 77598",
+   "status": "part",
+   "ok": "Everything is halal suitable except for chicken.",
+   "avoid": "Avoid all menu items containing Chicken.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Barcellos",
+   "addr": "636 State Highway 6 S, Ste 100, Sugar Land, TX 77478",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Blendz and Bites",
+   "addr": "10525 W Grand Pkwy S, Ste 100, Richmond, TX 77407",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Cafe 1464",
+   "addr": "12521 FM 1464 Rd, Sugar Land, Texas 77498",
+   "status": "part",
+   "ok": "Desserts and chicken only",
+   "avoid": "Only desserts and chicken are approved under this guide",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Cafe Pyaala",
+   "addr": "7120 FM 1464, Richmond, TX 77407",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Cafe Yasmeen",
+   "addr": "11920 S Texas 6 Suite 1300, Sugar Land, TX 77498",
+   "status": "part",
+   "ok": "Everything except beef",
+   "avoid": "Avoid beef",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Cluck Wagon",
+   "addr": "11836 S Texas 6, Sugar Land, TX 77498",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Ginsoy Extreme Chinese",
+   "addr": "18321 W Airport Blvd Suite 109, Richmond, TX 77407",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Grill DC (Turkish Cuisine)",
+   "addr": "11434 FM 1464 Suite 400, Richmond, TX 77407",
+   "status": "part",
+   "ok": "Everything is Halal except for the sausage",
+   "avoid": "Avoid all menu items containing sausage.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Midnight Cravings",
+   "addr": "636 Hwy 6 Suit 300, Sugar Land, TX, 77478",
+   "status": "part",
+   "ok": "All desserts are Halal Suitable except for cookies containing gummies",
+   "avoid": "Avoid all menu items containing gummies.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "New York Boyz HTX",
+   "addr": "8100 FM 1464, Richmond, TX 77407",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "OMG! burger (Sugarland and spring locations only)",
+   "addr": "13425 University Blvd #500, Sugar Land, TX 77479",
+   "status": "part",
+   "ok": "Chicken and beef only",
+   "avoid": "Avoid all menu items containing brisket, hot dogs, and beef bacon.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Pizza 101",
+   "addr": "15215 Southwest Fwy, Sugar Land, TX 77478",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Pizza Twist",
+   "addr": "10760 Barker Cypress Rd Ste 200, Cypress, TX 77433",
+   "status": "part",
+   "ok": "Everything except beef",
+   "avoid": "Avoid all menu items containing beef.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Pizza Twist",
+   "addr": "3370 Hwy 6, Sugar Land, TX 77478",
+   "status": "part",
+   "ok": "Everything is Halal except for the beef salami.",
+   "avoid": "Avoid all menu items containing beef salami.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Port of Peri Peri",
+   "addr": "2625 Town Center Blvd N, Sugar Land, TX 77479",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Raseeli Biryani and Grill",
+   "addr": "5022 Hwy 90 Alt, Sugar Land, TX 77498",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Sara's Halal Burgers & NYC Gyros",
+   "addr": "13420A W Bellfort, Sugar Land, TX 77498",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Shamsi’s Simply Greek",
+   "addr": "8620 Grand Mission Blvd, Richmond, TX 77407",
+   "status": "part",
+   "ok": "Chicken and lamb only",
+   "avoid": "Avoid all other menu items except for chicken and lamb. Burgers and hot dogs should be avoided as they don’t meet the standards of our guide.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Sizzling Gyro",
+   "addr": "11902 S Texas 6, Sugar Land, TX 77498",
+   "status": "part",
+   "ok": "Everything except Chapli Kabab",
+   "avoid": "Avoid Chapli Kabab",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Tangra's Daughter",
+   "addr": "4707 Hwy 6, Missouri City, TX 77459",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Urban Skillet",
+   "addr": "16525 Lexington Blvd, Sugar Land, TX 77479",
+   "status": "part",
+   "ok": "Everything is Halal except sausage, hot dogs, and brisket",
+   "avoid": "Avoid all menu items containing sausage, hot dogs, and brisket. The Katy location does not meet the standards of this Halal guide, and should be avoided.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Wah Coffee",
+   "addr": "8818 Harlem Rd Ste 900, Richmond, TX 77407",
+   "status": "part",
+   "ok": "Everything is halal suitable except beef.",
+   "avoid": "Avoid all menu items containing beef.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Wah Coffee",
+   "addr": "6560 Greatwood Pkwy #100, Sugar Land, TX 77479",
+   "status": "part",
+   "ok": "Everything is halal suitable except beef.",
+   "avoid": "Avoid all menu items containing beef.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Wing It",
+   "addr": "9409 S Texas 6, Houston, TX 77083",
+   "status": "part",
+   "ok": "Chicken only",
+   "avoid": "Avoid all other menu items except for chicken.",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Yaya’s Halal Grill",
+   "addr": "4821 LJ Pkwy #40, Sugar Land, TX 77479",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Zaitoon Hyderabadi Biryani",
+   "addr": "11200 S Wilcrest Dr, Houston, TX 77099",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Sugar Land / Missouri City / Richmond/Webster"
+  },
+  {
+   "name": "Green Bawarchi",
+   "addr": "4020 FM 1463 Rd, Ste 104, Katy, TX 77494",
+   "status": "call",
+   "ok": "Everything if Crescent chicken is available",
+   "avoid": "Call to confirm Crescent chicken availability",
+   "area": "Katy"
+  },
+  {
+   "name": "Sami’s Gyro House",
+   "addr": "23445 Kingsland Blvd #200, Katy, TX 77494",
+   "status": "part",
+   "ok": "Everything except chicken is Halal suitable",
+   "avoid": "Avoid all menu items containing chicken.",
+   "area": "Katy"
+  },
+  {
+   "name": "Turan Uyghur Kitchen",
+   "addr": "402 W Grand Pkwy S #108, Katy, TX 77494",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "None listed",
+   "area": "Katy"
+  },
+  {
+   "name": "Biryani House",
+   "addr": "10223 Broadway St, Pearland, TX 77584",
+   "status": "call",
+   "ok": "Everything if Crescent chicken is available",
+   "avoid": "Call to confirm Crescent chicken availability",
+   "area": "Pearland"
+  },
+  {
+   "name": "Aladin Kabab House",
+   "addr": "601 State Highway 75 N, Huntsville, TX 77320",
+   "status": "part",
+   "ok": "All meat except chicken",
+   "avoid": "Avoid chicken",
+   "area": "Huntsville"
+  },
+  {
+   "name": "Flame Masters",
+   "addr": "Pop-up restaurant, event-based",
+   "status": "full",
+   "ok": "Everything",
+   "avoid": "Only available for events",
+   "area": "Pop-ups / Event-Based"
+  }
+ ],
+ "brands": [
+  [
+   "Adam’s Halal Deli (Crescent Foods)",
+   "All products"
+  ],
+  [
+   "Aliyans",
+   "All products"
+  ],
+  [
+   "Ariana Meats",
+   "Hot dogs, sausages, and beef bacon"
+  ],
+  [
+   "Billydoe Meats",
+   "All products"
+  ],
+  [
+   "Crescent Foods",
+   "All products"
+  ],
+  [
+   "Emir Halal",
+   "All products"
+  ],
+  [
+   "Fatimah Zabiha Foods",
+   "All products"
+  ],
+  [
+   "Hal n Al",
+   "All products"
+  ],
+  [
+   "Halal Foundry",
+   "Hot dogs and sausages, and beef bacon"
+  ],
+  [
+   "Harb’s Farms",
+   "All products"
+  ],
+  [
+   "Nema",
+   "Hot dogs, sausages, and beef bacon (All other products are also Halal)"
+  ],
+  [
+   "One Stop Halal",
+   "All products"
+  ],
+  [
+   "Qasri Hills",
+   "All products"
+  ]
+ ]
+}

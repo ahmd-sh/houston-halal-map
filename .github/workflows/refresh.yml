@@ -1,0 +1,46 @@
+name: Refresh the map
+on:
+  schedule:
+    - cron: '14 11 * * *' # every day, 5:14 AM in Houston (6:14 in summer)
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: map
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/read-guide.mjs
+      - run: node scripts/geocode.mjs
+      - run: node scripts/build.mjs --allow-unplaced
+      - run: mkdir -p public && cp site/index.html public/
+      # GitHub only serves pages from a public repository on a free account
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !github.event.repository.private }}
+        with:
+          path: public
+      - id: deploy
+        if: ${{ !github.event.repository.private }}
+        uses: actions/deploy-pages@v4
+      - name: Remember what is live
+        run: |
+          node scripts/published.mjs
+          git config user.name "map refresh"
+          git config user.email "map-refresh@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || { git commit -m "Refresh from the guide"; git push; }
+      - name: Flag a change in the guide's own rules
+        run: if [ -f notes-changed.txt ]; then cat notes-changed.txt; exit 1; fi

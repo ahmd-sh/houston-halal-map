@@ -1,0 +1,24 @@
+# name|lat|lng|rank (1 = shown from far out)
+Houston|29.7604|-95.3698|1
+Sugar Land|29.6197|-95.6349|1
+Katy|29.7858|-95.8245|1
+Spring|30.0799|-95.4172|1
+The Woodlands|30.1658|-95.4893|1
+Conroe|30.3119|-95.4561|1
+Cypress|29.9691|-95.6972|1
+Pearland|29.5636|-95.2860|1
+Huntsville|30.7235|-95.5508|1
+Tomball|30.0972|-95.6161|2
+Humble|29.9988|-95.2622|2
+Pasadena|29.6911|-95.2091|2
+Missouri City|29.6186|-95.5377|2
+Richmond|29.5822|-95.7608|2
+Rosenberg|29.5572|-95.8086|3
+Webster|29.5377|-95.1183|2
+League City|29.5075|-95.0950|3
+Baytown|29.7355|-94.9774|2
+Bellaire|29.7058|-95.4588|3
+Stafford|29.6161|-95.5577|3
+Willis|30.4249|-95.4799|2
+New Waverly|30.5380|-95.4833|3
+Kingwood|30.0500|-95.1850|3
